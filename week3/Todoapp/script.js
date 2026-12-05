@@ -1,4 +1,3 @@
-// 1. Selecting HTML elements
 
 const form = document.querySelector("#todo-form");
 const input = document.querySelector("#task-input");
@@ -8,14 +7,12 @@ const errorMessage = document.querySelector("#error-message");
 const filters = document.querySelector(".filters");
 
 
-// 2. Application state
 
 let todos = loadTodos();
 
 let currentFilter = "all";
 
 
-// 3. Load tasks from localStorage
 
 function loadTodos() {
     try {
@@ -28,14 +25,12 @@ function loadTodos() {
 }
 
 
-// 4. Save tasks in localStorage
 
 function saveTodos() {
     localStorage.setItem("todos", JSON.stringify(todos));
 }
 
 
-// 5. Add a new task
 
 function addTodo(text) {
 
@@ -53,7 +48,6 @@ function addTodo(text) {
 }
 
 
-// 6. Delete a task
 
 function deleteTodo(id) {
 
@@ -65,7 +59,6 @@ function deleteTodo(id) {
 }
 
 
-// 7. Toggle task completion
 
 function toggleTodo(id) {
 
@@ -88,7 +81,6 @@ function toggleTodo(id) {
 }
 
 
-// 8. Get tasks according to selected filter
 
 function getFilteredTodos() {
 
@@ -104,7 +96,6 @@ function getFilteredTodos() {
 }
 
 
-// 9. Render tasks on the webpage
 
 function render() {
 
@@ -164,7 +155,6 @@ function render() {
 }
 
 
-// 10. Handle form submission
 
 form.addEventListener("submit", function(event) {
 
@@ -189,7 +179,6 @@ form.addEventListener("submit", function(event) {
 });
 
 
-// 11. Event delegation for task actions
 
 list.addEventListener("click", function(event) {
 
@@ -213,7 +202,6 @@ list.addEventListener("click", function(event) {
 });
 
 
-// 12. Filter button events
 
 filters.addEventListener("click", function(event) {
 
@@ -230,6 +218,5 @@ filters.addEventListener("click", function(event) {
 });
 
 
-// 13. Initial rendering
 
 render();
